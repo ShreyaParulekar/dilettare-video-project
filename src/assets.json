@@ -1,0 +1,187 @@
+{
+ "original-desktop-home": {
+  "file": "screenshots/original/desktop-home.png",
+  "need": "Original home, 1440 px",
+  "source": "capture"
+ },
+ "original-desktop-menu": {
+  "file": "screenshots/original/desktop-menu.png",
+  "need": "Original menu, 1440 px",
+  "source": "capture"
+ },
+ "original-desktop-prices": {
+  "file": "screenshots/original/desktop-prices.png",
+  "need": "Original prices, 1440 px",
+  "source": "capture"
+ },
+ "original-desktop-order": {
+  "file": "screenshots/original/desktop-order.png",
+  "need": "Original order, 1440 px",
+  "source": "capture"
+ },
+ "original-desktop-full": {
+  "file": "screenshots/original/desktop-full.png",
+  "need": "Original full, 1440 px",
+  "source": "capture"
+ },
+ "original-mobile-home": {
+  "file": "screenshots/original/mobile-home.png",
+  "need": "Original home, 390 px",
+  "source": "capture"
+ },
+ "original-mobile-menu": {
+  "file": "screenshots/original/mobile-menu.png",
+  "need": "Original menu, 390 px",
+  "source": "capture"
+ },
+ "original-mobile-prices": {
+  "file": "screenshots/original/mobile-prices.png",
+  "need": "Original prices, 390 px",
+  "source": "capture"
+ },
+ "original-mobile-order": {
+  "file": "screenshots/original/mobile-order.png",
+  "need": "Original order, 390 px",
+  "source": "capture"
+ },
+ "original-mobile-full": {
+  "file": "screenshots/original/mobile-full.png",
+  "need": "Original full, 390 px",
+  "source": "capture"
+ },
+ "redesign-desktop-home": {
+  "file": "screenshots/redesign/desktop-home.png",
+  "need": "Redesign home, 1440 px",
+  "source": "capture"
+ },
+ "redesign-desktop-menu": {
+  "file": "screenshots/redesign/desktop-menu.png",
+  "need": "Redesign menu, 1440 px",
+  "source": "capture"
+ },
+ "redesign-desktop-product-classic": {
+  "file": "screenshots/redesign/desktop-product-classic.png",
+  "need": "Redesign product classic, 1440 px",
+  "source": "capture"
+ },
+ "redesign-desktop-product-mango": {
+  "file": "screenshots/redesign/desktop-product-mango.png",
+  "need": "Redesign product mango, 1440 px",
+  "source": "capture"
+ },
+ "redesign-desktop-order": {
+  "file": "screenshots/redesign/desktop-order.png",
+  "need": "Redesign order, 1440 px",
+  "source": "capture"
+ },
+ "redesign-desktop-cart": {
+  "file": "screenshots/redesign/desktop-cart.png",
+  "need": "Redesign cart, 1440 px",
+  "source": "capture"
+ },
+ "redesign-desktop-full-home": {
+  "file": "screenshots/redesign/desktop-full-home.png",
+  "need": "Redesign full home, 1440 px",
+  "source": "capture"
+ },
+ "redesign-desktop-full-menu": {
+  "file": "screenshots/redesign/desktop-full-menu.png",
+  "need": "Redesign full menu, 1440 px",
+  "source": "capture"
+ },
+ "redesign-mobile-home": {
+  "file": "screenshots/redesign/mobile-home.png",
+  "need": "Redesign home, 390 px",
+  "source": "capture"
+ },
+ "redesign-mobile-menu": {
+  "file": "screenshots/redesign/mobile-menu.png",
+  "need": "Redesign menu, 390 px",
+  "source": "capture"
+ },
+ "redesign-mobile-product-classic": {
+  "file": "screenshots/redesign/mobile-product-classic.png",
+  "need": "Redesign product classic, 390 px",
+  "source": "capture"
+ },
+ "redesign-mobile-product-mango": {
+  "file": "screenshots/redesign/mobile-product-mango.png",
+  "need": "Redesign product mango, 390 px",
+  "source": "capture"
+ },
+ "redesign-mobile-order": {
+  "file": "screenshots/redesign/mobile-order.png",
+  "need": "Redesign order, 390 px",
+  "source": "capture"
+ },
+ "redesign-mobile-cart": {
+  "file": "screenshots/redesign/mobile-cart.png",
+  "need": "Redesign cart, 390 px",
+  "source": "capture"
+ },
+ "redesign-mobile-full-home": {
+  "file": "screenshots/redesign/mobile-full-home.png",
+  "need": "Redesign full home, 390 px",
+  "source": "capture"
+ },
+ "redesign-mobile-full-menu": {
+  "file": "screenshots/redesign/mobile-full-menu.png",
+  "need": "Redesign full menu, 390 px",
+  "source": "capture"
+ },
+ "original-scroll": {
+  "file": "recordings/original-scroll.webm",
+  "need": "Scroll of the original site",
+  "source": "capture"
+ },
+ "order-mobile": {
+  "file": "recordings/order-mobile.webm",
+  "need": "Phone flow from product page to cart",
+  "source": "capture"
+ },
+ "framer-published": {
+  "file": "screenshots/framer/published.png",
+  "need": "Framer publish URL, to check for the badge",
+  "source": "capture"
+ },
+ "logo": {
+  "file": "brand/logo.png",
+  "need": "Bakery logo (PNG, transparent)",
+  "source": "you"
+ },
+ "reference": {
+  "file": "reference/style.png",
+  "need": "Reference video screenshot",
+  "source": "you"
+ },
+ "framer-canvas": {
+  "file": "screenshots/framer/canvas.png",
+  "need": "Framer editor canvas",
+  "source": "you"
+ },
+ "framer-styles": {
+  "file": "screenshots/framer/styles.png",
+  "need": "Framer colour and text styles",
+  "source": "you"
+ },
+ "framer-badge": {
+  "file": "screenshots/framer/badge-before.png",
+  "need": "Page showing the Made in Framer badge",
+  "source": "you"
+ },
+ "code-excerpt": {
+  "file": "code/excerpt.txt",
+  "need": "Real code you edited, 10 to 20 lines, no keys or numbers",
+  "source": "you"
+ },
+ "code-result": {
+  "file": "recordings/code-result.mp4",
+  "need": "Recording of what that code does",
+  "source": "you"
+ },
+ "whatsapp-mobile": {
+  "file": "recordings/whatsapp-mobile.mp4",
+  "need": "Prefilled WhatsApp message, number and personal details hidden",
+  "source": "you"
+ }
+}

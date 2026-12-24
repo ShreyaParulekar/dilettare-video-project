@@ -1,0 +1,50 @@
+{
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "color": {
+    "cream": "#F4EEE3",
+    "paper": "#FBF7F0",
+    "ink": "#1C1714",
+    "muted": "#6B6058",
+    "espresso": "#7A4A2E",
+    "line": "#DDD2C0",
+    "code": "#231D19"
+  },
+  "font": {
+    "display": "'Inter Tight', sans-serif",
+    "body": "'Inter', sans-serif",
+    "mono": "'JetBrains Mono', monospace"
+  },
+  "type": {
+    "hero": 128,
+    "title": 72,
+    "subtitle": 40,
+    "body": 30,
+    "label": 22,
+    "code": 24
+  },
+  "space": [
+    8,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96
+  ],
+  "radius": {
+    "frame": 18,
+    "card": 24
+  },
+  "motion": {
+    "enterFrames": 18,
+    "exitFrames": 12,
+    "rise": 24,
+    "stagger": 4,
+    "transitionFrames": 10,
+    "titleCardFrames": 36
+  }
+}

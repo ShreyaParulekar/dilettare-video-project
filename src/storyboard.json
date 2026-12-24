@@ -1,0 +1,187 @@
+[
+ {
+  "id": "01",
+  "title": "Project introduction",
+  "seconds": 10,
+  "kind": "intro",
+  "label": "DESIGN ENGINEERING CASE STUDY",
+  "heading": "Dilettare",
+  "visual": "Wordmark left, redesign home in a browser right",
+  "assets": [
+   "redesign-desktop-home"
+  ],
+  "text": [
+   "An independent redesign for a friend's Instagram-based bakery",
+   "[Your name and role]"
+  ],
+  "motion": "Title rises; browser follows"
+ },
+ {
+  "id": "02",
+  "title": "Original college project",
+  "seconds": 16,
+  "kind": "showcase",
+  "label": "THE STARTING POINT",
+  "heading": "A single-page college project",
+  "visual": "Scroll recording in a browser, credit at right",
+  "assets": [
+   "original-scroll"
+  ],
+  "text": [
+   "Single-page bakery website",
+   "Site footer credits Vidhisha Kamble and Sania Patel",
+   "[Your role in the college project]"
+  ],
+  "motion": "One continuous scroll"
+ },
+ {
+  "id": "03",
+  "title": "Why I redesigned it",
+  "seconds": 16,
+  "kind": "decision",
+  "label": "THE BRIEF",
+  "heading": "Built for how the bakery works",
+  "visual": "Original ordering section left, business facts right",
+  "assets": [
+   "original-desktop-order"
+  ],
+  "text": [
+   "A friend's Instagram-based bakery",
+   "The owner confirms availability and payment on WhatsApp",
+   "[Why you chose to redesign]"
+  ],
+  "motion": "Lines appear in turn"
+ },
+ {
+  "id": "04",
+  "title": "Design exploration and visual direction",
+  "seconds": 18,
+  "kind": "compare",
+  "label": "EXPLORATION",
+  "heading": "Visual direction",
+  "visual": "Framer canvas beside Framer styles",
+  "assets": [
+   "framer-canvas",
+   "framer-styles"
+  ],
+  "text": [
+   "[Direction you chose]",
+   "[What you rejected and why]"
+  ],
+  "motion": "Panels enter in turn"
+ },
+ {
+  "id": "05",
+  "title": "Design decisions and information architecture",
+  "seconds": 28,
+  "kind": "decision",
+  "label": "INFORMATION ARCHITECTURE",
+  "heading": "From one page to a shop",
+  "visual": "Home, menu, product page in turn; decision callouts right",
+  "assets": [
+   "redesign-desktop-home",
+   "redesign-desktop-menu",
+   "redesign-desktop-product-classic"
+  ],
+  "text": [
+   "Separate pages for menu, product and order",
+   "Menu grouped by category",
+   "Options chosen on the product page"
+  ],
+  "motion": "Screens crossfade; callouts stagger"
+ },
+ {
+  "id": "06",
+  "title": "Product discovery and ordering",
+  "seconds": 26,
+  "kind": "showcase",
+  "label": "PRODUCT FLOW",
+  "heading": "Browse, choose, review",
+  "visual": "Phone recording, step callouts right",
+  "assets": [
+   "order-mobile"
+  ],
+  "text": [
+   "Open a product",
+   "Choose base, egg and size",
+   "Add to order and review"
+  ],
+  "motion": "Callouts follow the recording"
+ },
+ {
+  "id": "07",
+  "title": "Framer design to local code editing",
+  "seconds": 22,
+  "kind": "code",
+  "label": "DESIGN TO CODE",
+  "heading": "Refined after Framer",
+  "visual": "Code excerpt left, badge before and site after right",
+  "assets": [
+   "framer-badge",
+   "redesign-desktop-home"
+  ],
+  "text": [
+   "Designed in Framer",
+   "Edited the code locally",
+   "Removed the Made in Framer badge and unneeded components",
+   "Checked, refined, deployed"
+  ],
+  "motion": "Excerpt appears; before swaps to after"
+ },
+ {
+  "id": "08",
+  "title": "WhatsApp ordering and business workflow",
+  "seconds": 20,
+  "kind": "showcase",
+  "label": "BUSINESS DECISION",
+  "heading": "The owner confirms every order",
+  "visual": "Cart, then the WhatsApp message on a phone",
+  "assets": [
+   "redesign-mobile-cart",
+   "whatsapp-mobile"
+  ],
+  "text": [
+   "Customer builds the order on the site",
+   "WhatsApp opens a direct conversation",
+   "Owner confirms availability and payment"
+  ],
+  "motion": "Three steps draw in order"
+ },
+ {
+  "id": "09",
+  "title": "Before-and-after comparison",
+  "seconds": 14,
+  "kind": "compare",
+  "label": "BEFORE / AFTER",
+  "heading": "Same section, same viewport",
+  "visual": "Both menus side by side at 1440 px",
+  "assets": [
+   "original-desktop-menu",
+   "redesign-desktop-menu"
+  ],
+  "text": [
+   "College original",
+   "Independent redesign",
+   "Trade-off: the original price chart compares sizes at a glance"
+  ],
+  "motion": "Divider wipe; synced pan"
+ },
+ {
+  "id": "10",
+  "title": "Final showcase and reflection",
+  "seconds": 10,
+  "kind": "closing",
+  "label": "REFLECTION",
+  "heading": "What I learned",
+  "visual": "Redesign home, reflection right",
+  "assets": [
+   "redesign-desktop-full-home"
+  ],
+  "text": [
+   "[Your reflection]",
+   "[What you would improve next]",
+   "[Portfolio link]"
+  ],
+  "motion": "Slow pan, then hold"
+ }
+]

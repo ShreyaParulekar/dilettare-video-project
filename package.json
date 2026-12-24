@@ -1,0 +1,27 @@
+{
+  "name": "dilettare-case-study",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "capture": "node scripts/capture.mjs && node scripts/sync-assets.mjs",
+    "sync": "node scripts/sync-assets.mjs",
+    "studio": "npm run sync && remotion studio src/index.ts",
+    "check": "npm run sync && tsc --noEmit && node scripts/check-project.mjs",
+    "render": "npm run sync && node scripts/check-project.mjs --strict && remotion render src/index.ts CaseStudy out/dilettare-case-study.mp4"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.3.2",
+    "@fontsource/inter-tight": "5.3.1",
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "~5.9",
+    "playwright": "^1.50.0"
+  }
+}

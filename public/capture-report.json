@@ -1,0 +1,97 @@
+{
+ "capturedAt": "2026-12-24T07:32:17.817Z",
+ "steps": [
+  {
+   "name": "original desktop home + full",
+   "ok": true
+  },
+  {
+   "name": "original desktop menu",
+   "ok": true
+  },
+  {
+   "name": "original desktop prices",
+   "ok": true
+  },
+  {
+   "name": "original desktop order",
+   "ok": true
+  },
+  {
+   "name": "redesign desktop home",
+   "ok": true
+  },
+  {
+   "name": "redesign desktop menu",
+   "ok": true
+  },
+  {
+   "name": "redesign desktop product-classic",
+   "ok": true
+  },
+  {
+   "name": "redesign desktop product-mango",
+   "ok": true
+  },
+  {
+   "name": "redesign desktop order",
+   "ok": true
+  },
+  {
+   "name": "redesign desktop cart",
+   "ok": true
+  },
+  {
+   "name": "original mobile home + full",
+   "ok": true
+  },
+  {
+   "name": "original mobile menu",
+   "ok": true
+  },
+  {
+   "name": "original mobile prices",
+   "ok": true
+  },
+  {
+   "name": "original mobile order",
+   "ok": true
+  },
+  {
+   "name": "redesign mobile home",
+   "ok": true
+  },
+  {
+   "name": "redesign mobile menu",
+   "ok": true
+  },
+  {
+   "name": "redesign mobile product-classic",
+   "ok": true
+  },
+  {
+   "name": "redesign mobile product-mango",
+   "ok": true
+  },
+  {
+   "name": "redesign mobile order",
+   "ok": true
+  },
+  {
+   "name": "redesign mobile cart",
+   "ok": true
+  },
+  {
+   "name": "recording original scroll",
+   "ok": true
+  },
+  {
+   "name": "recording mobile order flow",
+   "ok": true
+  },
+  {
+   "name": "framer publish URL",
+   "ok": true
+  }
+ ]
+}
