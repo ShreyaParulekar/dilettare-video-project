@@ -22,3 +22,5 @@ Edit `src/storyboard.json`, `src/theme.json`, `src/layout.json`. See `ASSETS.md`
 
 ## Later, after approval
 Narration script, then a warm, professional AI female voice with a neutral Indian English accent in `public/audio/`.
+
+# dilettare-video-project
