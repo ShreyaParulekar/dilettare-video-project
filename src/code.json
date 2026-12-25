@@ -1,1 +1,1 @@
-""
+"// Removed in commit 7beb322\n\n// script that mounted the badge\n(function(){X&&i(()=>{h(document.getElementById(`__framer-badge-container`),u(d,{},u(g(()=>import(`./PX9hIOIVM.Ddd6JpZt-5672edc6.js`)))))})})()\n\n<!-- container, in 20 pages -->\n<div id=\"__framer-badge-container\">\n\n/* its positioning rule */\n#__framer-badge-container{pointer-events:none;width:100%;z-index:calc(var(--infinity,2147480000));justify-content:flex-end;padding:20px;display:flex;position:fixed;bottom:0}\n"

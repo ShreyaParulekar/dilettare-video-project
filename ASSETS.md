@@ -33,6 +33,7 @@ A tick means the file exists. Regenerate with `npm run sync`.
 - [x] `public/recordings/original-scroll.webm`: Scroll of the original site
 - [x] `public/recordings/order-mobile.webm`: Phone flow from product page to cart
 - [x] `public/screenshots/framer/published.png`: Framer publish URL, to check for the badge
+- [x] `public/screenshots/framer/published.png`: Framer publish address, showing the Made in Framer badge
 
 ## Supplied by you
 
@@ -40,7 +41,6 @@ A tick means the file exists. Regenerate with `npm run sync`.
 - [ ] `public/reference/style.png`: Reference video screenshot
 - [ ] `public/screenshots/framer/canvas.png`: Framer editor canvas
 - [ ] `public/screenshots/framer/styles.png`: Framer colour and text styles
-- [ ] `public/screenshots/framer/badge-before.png`: Page showing the Made in Framer badge
-- [ ] `public/code/excerpt.txt`: Real code you edited, 10 to 20 lines, no keys or numbers
+- [x] `public/code/excerpt.txt`: Real code you edited, 10 to 20 lines, no keys or numbers
 - [ ] `public/recordings/code-result.mp4`: Recording of what that code does
 - [ ] `public/recordings/whatsapp-mobile.mp4`: Prefilled WhatsApp message, number and personal details hidden

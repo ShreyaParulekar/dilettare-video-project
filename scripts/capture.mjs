@@ -60,7 +60,8 @@ const redact = (page) => page.evaluate(() => {
       if (el !== document.body) el.querySelectorAll('img').forEach((i) => (i.style.filter = 'blur(14px)'));
     }
   }
-  document.querySelectorAll('input[type=tel]').forEach((i) => (i.style.filter = 'blur(8px)'));
+  // Only filled phone fields are hidden. Empty ones hold nothing private.
+  document.querySelectorAll('input[type=tel]').forEach((i) => { if (i.value) i.style.filter = 'blur(8px)'; });
   document.querySelectorAll('img[alt*="ustomer" i], img[src*="Nx9BVeE04nN2"]').forEach((i) => (i.style.filter = 'blur(14px)'));
 });
 

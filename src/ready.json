@@ -32,8 +32,8 @@
  "reference": false,
  "framer-canvas": false,
  "framer-styles": false,
- "framer-badge": false,
- "code-excerpt": false,
+ "framer-badge": true,
+ "code-excerpt": true,
  "code-result": false,
  "whatsapp-mobile": false
 }

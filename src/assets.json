@@ -165,9 +165,9 @@
   "source": "you"
  },
  "framer-badge": {
-  "file": "screenshots/framer/badge-before.png",
-  "need": "Page showing the Made in Framer badge",
-  "source": "you"
+  "file": "screenshots/framer/published.png",
+  "need": "Framer publish address, showing the Made in Framer badge",
+  "source": "capture"
  },
  "code-excerpt": {
   "file": "code/excerpt.txt",

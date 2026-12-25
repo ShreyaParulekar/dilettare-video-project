@@ -59,7 +59,7 @@ export const CodeDemo: React.FC<{s: Scene}> = ({s}) => {
     <><Head s={s} />
       <Box zone="left" style={{width: 600, background: t.color.code, color: t.color.paper, borderRadius: t.radius.card, padding: 32, boxSizing: 'border-box', overflow: 'hidden'}}>
         {/* Only the real excerpt from public/code/excerpt.txt is ever shown. */}
-        <pre style={{margin: 0, whiteSpace: 'pre-wrap', font: `400 ${t.type.code}px/1.6 ${t.font.mono}`}}>{code || 'PLACEHOLDER: your real code excerpt'}</pre>
+        <pre style={{margin: 0, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', font: `400 ${t.type.code}px/1.6 ${t.font.mono}`, fontVariantLigatures: 'none'}}>{code || 'PLACEHOLDER: your real code excerpt'}</pre>
       </Box>
       <Box zone="left" style={{left: 728, width: 600}}>
         <Sequence durationInFrames={half} layout="none"><Screen id={before} /></Sequence>
