@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Sequence, Series} from 'remotion';
+import {AbsoluteFill, Sequence, Series, getInputProps} from 'remotion';
 import storyboard from './storyboard.json';
 import theme from './theme.json';
 import {BeforeAfter, ClosingScene, CodeDemo, DesignDecision, IntroTitle, WebsiteShowcase} from './components/scenes';
@@ -30,5 +30,7 @@ export const CaseStudy: React.FC = () => (
         );
       })}
     </Series>
+    {/* Marks review copies, made with --props='{"preview":true}'. */}
+    {getInputProps().preview ? <div style={{position: 'absolute', right: 32, top: 24, padding: '8px 20px', background: theme.color.ink, color: theme.color.cream, font: `700 ${theme.type.label}px ${theme.font.body}`}}>PREVIEW · NOT FINAL</div> : null}
   </AbsoluteFill>
 );

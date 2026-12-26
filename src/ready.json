@@ -30,10 +30,9 @@
  "framer-published": true,
  "logo": false,
  "reference": false,
- "framer-canvas": false,
- "framer-styles": false,
+ "framer-canvas": true,
+ "framer-styles": true,
  "framer-badge": true,
  "code-excerpt": true,
- "code-result": false,
  "whatsapp-mobile": false
 }

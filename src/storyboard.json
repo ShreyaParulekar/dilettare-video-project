@@ -59,16 +59,17 @@
   "kind": "compare",
   "label": "EXPLORATION",
   "heading": "Visual direction",
-  "visual": "Framer canvas beside Framer styles",
+  "visual": "Framer home page render beside the design system page",
   "assets": [
    "framer-canvas",
    "framer-styles"
   ],
   "text": [
-   "[Direction you chose]",
-   "[What you rejected and why]"
+   "Home page in Framer",
+   "Design system page in Framer",
+   "[Direction you chose, and what you rejected]"
   ],
-  "motion": "Panels enter in turn"
+  "motion": "Wipe, then both pan"
  },
  {
   "id": "05",

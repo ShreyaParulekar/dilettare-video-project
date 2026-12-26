@@ -4,6 +4,7 @@ import theme from '../theme.json';
 import layout from '../layout.json';
 import assets from '../assets.json';
 import ready from '../ready.json';
+import starts from '../starts.json';
 
 export const t = theme;
 export type Zone = keyof typeof layout;
@@ -32,11 +33,11 @@ export const SceneTransition: React.FC<{children: React.ReactNode}> = ({children
 /** Real media when the file exists, otherwise a labelled placeholder. `pan` scrolls a tall screenshot. */
 export const Asset: React.FC<{id: AssetId; pan?: boolean}> = ({id, pan}) => {
   const frame = useCurrentFrame();
-  const {durationInFrames} = useVideoConfig();
+  const {durationInFrames, fps} = useVideoConfig();
   const a = assets[id];
   const y = pan ? interpolate(frame, [30, durationInFrames - 30], [0, 100], clamp) : 0;
   const fill: React.CSSProperties = {width: '100%', height: '100%', objectFit: 'cover', objectPosition: `50% ${y}%`};
-  if (isReady(id)) return /\.(mp4|webm)$/.test(a.file) ? <OffthreadVideo muted src={staticFile(a.file)} style={{...fill, objectFit: 'contain'}} /> : <Img src={staticFile(a.file)} style={fill} />;
+  if (isReady(id)) return /\.(mp4|webm)$/.test(a.file) ? <OffthreadVideo muted src={staticFile(a.file)} trimBefore={Math.round(((starts as Record<string, number>)[id] ?? 0) * fps)} playbackRate={'playbackRate' in a ? a.playbackRate : 1} style={{...fill, objectFit: 'contain'}} /> : <Img src={staticFile(a.file)} style={fill} />;
   return (
     <div style={{...fill, boxSizing: 'border-box', border: `3px dashed ${t.color.line}`, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center', padding: 24, gap: 12, font: `500 ${t.type.label}px ${t.font.body}`, color: t.color.muted}}>
       <strong>PLACEHOLDER</strong><span>{a.need}</span>

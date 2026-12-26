@@ -132,12 +132,15 @@
  "original-scroll": {
   "file": "recordings/original-scroll.webm",
   "need": "Scroll of the original site",
-  "source": "capture"
+  "source": "capture",
+  "startSeconds": 11.5,
+  "playbackRate": 2
  },
  "order-mobile": {
   "file": "recordings/order-mobile.webm",
   "need": "Phone flow from product page to cart",
-  "source": "capture"
+  "source": "capture",
+  "startSeconds": 1.2
  },
  "framer-published": {
   "file": "screenshots/framer/published.png",
@@ -146,23 +149,23 @@
  },
  "logo": {
   "file": "brand/logo.png",
-  "need": "Bakery logo (PNG, transparent)",
+  "need": "Optional: bakery logo (PNG, transparent); no scene uses it",
   "source": "you"
  },
  "reference": {
   "file": "reference/style.png",
-  "need": "Reference video screenshot",
+  "need": "Optional: reference video screenshot; no scene uses it",
   "source": "you"
  },
  "framer-canvas": {
   "file": "screenshots/framer/canvas.png",
-  "need": "Framer editor canvas",
-  "source": "you"
+  "need": "Framer home page render (desktop)",
+  "source": "framer"
  },
  "framer-styles": {
   "file": "screenshots/framer/styles.png",
-  "need": "Framer colour and text styles",
-  "source": "you"
+  "need": "Framer design system page render",
+  "source": "framer"
  },
  "framer-badge": {
   "file": "screenshots/framer/published.png",
@@ -172,12 +175,7 @@
  "code-excerpt": {
   "file": "code/excerpt.txt",
   "need": "Real code you edited, 10 to 20 lines, no keys or numbers",
-  "source": "you"
- },
- "code-result": {
-  "file": "recordings/code-result.mp4",
-  "need": "Recording of what that code does",
-  "source": "you"
+  "source": "repo"
  },
  "whatsapp-mobile": {
   "file": "recordings/whatsapp-mobile.mp4",

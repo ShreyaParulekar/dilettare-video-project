@@ -35,12 +35,17 @@ A tick means the file exists. Regenerate with `npm run sync`.
 - [x] `public/screenshots/framer/published.png`: Framer publish URL, to check for the badge
 - [x] `public/screenshots/framer/published.png`: Framer publish address, showing the Made in Framer badge
 
+## Rendered from the Framer project
+
+- [x] `public/screenshots/framer/canvas.png`: Framer home page render (desktop)
+- [x] `public/screenshots/framer/styles.png`: Framer design system page render
+
+## From the website repository
+
+- [x] `public/code/excerpt.txt`: Real code you edited, 10 to 20 lines, no keys or numbers
+
 ## Supplied by you
 
-- [ ] `public/brand/logo.png`: Bakery logo (PNG, transparent)
-- [ ] `public/reference/style.png`: Reference video screenshot
-- [ ] `public/screenshots/framer/canvas.png`: Framer editor canvas
-- [ ] `public/screenshots/framer/styles.png`: Framer colour and text styles
-- [x] `public/code/excerpt.txt`: Real code you edited, 10 to 20 lines, no keys or numbers
-- [ ] `public/recordings/code-result.mp4`: Recording of what that code does
+- [ ] `public/brand/logo.png`: Optional: bakery logo (PNG, transparent); no scene uses it
+- [ ] `public/reference/style.png`: Optional: reference video screenshot; no scene uses it
 - [ ] `public/recordings/whatsapp-mobile.mp4`: Prefilled WhatsApp message, number and personal details hidden
