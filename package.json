@@ -4,17 +4,17 @@
   "version": "0.1.0",
   "scripts": {
     "capture": "node scripts/capture.mjs",
-    "sync": "node scripts/sync-assets.mjs",
-    "postcapture": "node scripts/sync-assets.mjs",
-    "studio": "npm run sync && remotion studio src/index.ts",
-    "preview": "npm run sync && remotion render src/index.ts CaseStudy out/preview-not-final.mp4 --scale=0.3333333333333333 --props=preview-props.json",
-    "check": "npm run sync && tsc --noEmit && node scripts/check-project.mjs",
-    "render": "npm run sync && node scripts/check-project.mjs --strict && remotion render src/index.ts CaseStudy out/dilettare-case-study.mp4"
+    "studio": "remotion studio src/index.ts",
+    "check": "tsc --noEmit && node scripts/check-project.mjs",
+    "preview": "remotion render src/index.ts CaseStudy out/preview.mp4 --scale=0.5",
+    "render": "node scripts/check-project.mjs && remotion render src/index.ts CaseStudy out/dilettare-case-study.mp4"
   },
   "dependencies": {
+    "@fontsource/geist-sans": "^6.0.0",
     "@fontsource/inter": "5.3.2",
     "@fontsource/inter-tight": "5.3.1",
     "@fontsource/jetbrains-mono": "5.3.1",
+    "@fontsource/mouse-memoirs": "^6.0.0",
     "@remotion/cli": "4.0.551",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -23,7 +23,7 @@
   "devDependencies": {
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "typescript": "~5.9",
-    "playwright": "^1.50.0"
+    "playwright": "^1.50.0",
+    "typescript": "~5.9"
   }
 }

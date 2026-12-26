@@ -1,30 +1,17 @@
 import {existsSync, readFileSync} from 'node:fs';
-const read = (f) => JSON.parse(readFileSync(new URL(`../src/${f}.json`, import.meta.url)));
-const [story, assets, layout, theme] = ['storyboard', 'assets', 'layout', 'theme'].map(read);
+const root = new URL('../', import.meta.url);
+const film = JSON.parse(readFileSync(new URL('src/film.json', root)));
+const env = JSON.parse(readFileSync(new URL('src/envelope.json', root)));
 const errors = [];
-
-const total = story.reduce((n, s) => n + s.seconds, 0);
+const total = film.reduce((n, s) => n + s.seconds, 0);
 console.log(`Duration: ${total} s`);
-if (total !== 180) errors.push(`Duration is ${total} s, target 180 s`);
-
-for (const [name, z] of Object.entries(layout)) {
-  if (z.x + z.w > theme.video.width || z.y + z.h > theme.video.height) errors.push(`${name} leaves the frame`);
-}
-
-const lum = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255)
-  .map((c) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4))
-  .reduce((n, c, i) => n + c * [0.2126, 0.7152, 0.0722][i], 0);
-for (const fg of ['ink', 'muted', 'espresso']) {
-  const r = (lum(theme.color.cream) + 0.05) / (lum(theme.color[fg]) + 0.05);
-  console.log(`Contrast ${fg} on cream: ${r.toFixed(2)}:1`);
-  if (r < 4.5) errors.push(`${fg} contrast below 4.5:1`);
-}
-
-for (const s of story) for (const a of s.assets) if (!assets[a]) errors.push(`Scene ${s.id}: unknown asset ${a}`);
-const used = [...new Set(story.flatMap((x) => x.assets))];
-const missing = used.filter((id) => assets[id] && !existsSync(new URL(`../public/${assets[id].file}`, import.meta.url)));
-console.log(`Assets the storyboard uses: ${used.length}, missing: ${missing.length}`);
-if (process.argv.includes('--strict') && missing.length) errors.push(`Cannot render while assets are missing: ${missing.join(', ')}`);
-
+if (total !== 180) errors.push('Duration is not 180 s');
+film.forEach((s, i) => {
+  const voice = env[i].length / 30;
+  if (voice + 0.4 > s.seconds) errors.push(`${s.id}: narration ${voice.toFixed(1)} s does not fit ${s.seconds} s`);
+  if (!existsSync(new URL(`public/film/vo/n${String(i + 1).padStart(2, '0')}.mp3`, root))) errors.push(`${s.id}: voice file missing`);
+});
+const src = readFileSync(new URL('src/scenes.tsx', root), 'utf8');
+for (const [, f] of src.matchAll(/['"]((?:explore\/)?[\w-]+\.jpg)['"]/g)) if (!existsSync(new URL(`public/film/${f}`, root))) errors.push(`Missing public/film/${f}`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log('Checks passed');

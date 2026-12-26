@@ -1,36 +1,36 @@
 import React from 'react';
-import {AbsoluteFill, Sequence, Series, getInputProps} from 'remotion';
-import storyboard from './storyboard.json';
-import theme from './theme.json';
-import {BeforeAfter, ClosingScene, CodeDemo, DesignDecision, IntroTitle, WebsiteShowcase} from './components/scenes';
-import {SceneTransition} from './components/base';
-import {TitleCard} from './components/titles';
+import {AbsoluteFill, Audio, Sequence, Series, useCurrentFrame} from 'remotion';
+import film_ from './film.json';
+import envelope from './envelope.json';
+import {SCENES} from './scenes';
+import {Narrator} from './Narrator';
+import {C, film, Headline, lin, sans} from './ui';
 
-export type Scene = (typeof storyboard)[number];
-const kinds: Record<string, React.FC<{s: Scene}>> = {intro: IntroTitle, showcase: WebsiteShowcase, decision: DesignDecision, compare: BeforeAfter, code: CodeDemo, closing: ClosingScene};
-export const totalFrames = storyboard.reduce((n, s) => n + s.seconds * theme.video.fps, 0);
-const card = theme.motion.titleCardFrames;
+const FPS = 30, VOICE_AT = 12;
+export const totalFrames = film_.reduce((n, s) => n + s.seconds * FPS, 0);
+const starts = film_.map((_, i) => film_.slice(0, i).reduce((n, s) => n + s.seconds * FPS, 0));
+const levels = new Array<number>(totalFrames).fill(0);
+envelope.forEach((e, i) => e.forEach((v, k) => { levels[starts[i] + VOICE_AT + k] = v; }));
+
+const Scene: React.FC<{i: number}> = ({i}) => {
+  const f = useCurrentFrame();
+  const s = film_[i], n = s.seconds * FPS;
+  const Body = SCENES[s.id];
+  const out = i === film_.length - 1 ? 1 : lin(f, n - 8, n, 1, 0);
+  return (
+    <AbsoluteFill style={{opacity: Math.min(lin(f, 0, 10), out)}}>
+      {s.id !== 'opening' && <Headline title={s.title} support={s.support} />}
+      <Body />
+    </AbsoluteFill>
+  );
+};
 
 export const CaseStudy: React.FC = () => (
-  <AbsoluteFill style={{background: theme.color.cream}}>
-    <Series>
-      {storyboard.map((s) => {
-        const C = kinds[s.kind];
-        return (
-          <Series.Sequence key={s.id} durationInFrames={s.seconds * theme.video.fps}>
-            <SceneTransition>
-              {s.kind === 'intro' ? <C s={s} /> : (
-                <>
-                  <Sequence durationInFrames={card}><TitleCard number={s.id} title={s.title} /></Sequence>
-                  <Sequence from={card}><C s={s} /></Sequence>
-                </>
-              )}
-            </SceneTransition>
-          </Series.Sequence>
-        );
-      })}
-    </Series>
-    {/* Marks review copies, made with --props='{"preview":true}'. */}
-    {getInputProps().preview ? <div style={{position: 'absolute', right: 32, top: 24, padding: '8px 20px', background: theme.color.ink, color: theme.color.cream, font: `700 ${theme.type.label}px ${theme.font.body}`}}>PREVIEW · NOT FINAL</div> : null}
+  <AbsoluteFill style={{background: C.cream, fontFamily: sans}}>
+    <Series>{film_.map((s, i) => <Series.Sequence key={s.id} durationInFrames={s.seconds * FPS}><Scene i={i} /></Series.Sequence>)}</Series>
+    {film_.map((s, i) => (
+      <Sequence key={s.id} from={starts[i] + VOICE_AT}><Audio src={film(`vo/n${String(i + 1).padStart(2, '0')}.mp3`)} /></Sequence>
+    ))}
+    <Narrator levels={levels} offset={0} />
   </AbsoluteFill>
 );

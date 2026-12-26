@@ -1,3 +1,7 @@
+## Current cut (branch `final-cut`)
+
+`npm run check`, then `npm run preview` (writes `out/preview.mp4`). Scenes are in `src/scenes.tsx`, timing and on-screen text in `src/film.json`, narration in `src/narration.json`, footage in `public/film/`. The voice is Kokoro `af_heart` (`scripts/voice.py`). The sections below describe the earlier cut and are out of date.
+
 # Dilettare case-study video
 
 Status: initialised. No video, narration or audio has been produced.

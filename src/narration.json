@@ -1,0 +1,10 @@
+["Dilettare is a small Instagram tiramisu bakery. This is how I redesigned its website.",
+"The starting point was a college project: a single-page bakery website, with the introduction, menu, prices and ordering details, all in one long scroll.",
+"The bakery, meanwhile, collected orders through Google Forms. I set out to turn one page into a complete website, where browsing and ordering belong together.",
+"Along the way, I explored other directions: a stacked photo collection, a simpler baker's story, an icon-led menu, and a bold footer. They were good alternatives. The final direction offered more detailed designs, and a stronger overall experience.",
+"I designed that direction in Framer, keeping it warm, playful and editorial. There are now pages for Home, Menu, individual desserts, About, Contact and Order. The menu groups flavours into the Classics, Summer Soirée, New Additions and Tipsy Tiramisu, with a clear alcohol notice.",
+"Here's an order from start to finish. First, Filter Kaapi Tiramisu on a sponge base, eggless, three hundred and fifty millilitres. Then a second one on ladyfingers, three hundred millilitres. Ladyfingers contain egg, so the site won't allow an eggless version. The cart holds one of each, at four hundred and twenty-nine rupees apiece: eight hundred and fifty-eight in total. Then come contact details, a date, a time, and pickup.",
+"The website writes all of this into a WhatsApp message, ready to send. It's an order request, not a confirmation. The bakery confirms availability, and shares payment details in the chat.",
+"I exported the Framer design as a local website using Uncage, then customised the code. One example was removing the Made in Framer badge. Here is the badge before, and the code that was removed.",
+"Reviews run on Supabase, which is built on PostgreSQL. Visitors can read reviews, and add their own, with a star rating and an optional photo. Row level security policies govern access.",
+"After testing the layouts and the order flow, I deployed the site. What started as one page is now a complete website, shaped around how this bakery takes orders."]

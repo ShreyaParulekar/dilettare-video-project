@@ -1,0 +1,12 @@
+[
+ {"id":"opening","seconds":10,"title":"Dilettare","support":"Design engineering case study · Website design, code, backend, testing, deployment"},
+ {"id":"college","seconds":14,"title":"It began as one page","support":"The college project: a single long scroll"},
+ {"id":"gap","seconds":14,"title":"Room to grow","support":"From one page and Google Forms to a multi-page website"},
+ {"id":"explore","seconds":17,"title":"Roads not taken","support":"Good alternatives. The final direction went further."},
+ {"id":"final","seconds":22,"title":"A fuller experience","support":"Home · Menu · Desserts · About · Contact · Order"},
+ {"id":"order","seconds":32,"title":"From craving to cart","support":"Flavour · Base · Egg · Size · Quantity"},
+ {"id":"whatsapp","seconds":18,"title":"A request, then a confirmation","support":"Demo conversation · fictional details"},
+ {"id":"code","seconds":20,"title":"From canvas to code","support":"Framer · Uncage local export · Custom code"},
+ {"id":"reviews","seconds":18,"title":"Reviews with a backend","support":"Supabase PostgreSQL · Read and add reviews · Photo upload · Row level security"},
+ {"id":"close","seconds":15,"title":"One page, now a whole shop","support":"Tested and deployed"}
+]
