@@ -7,7 +7,7 @@
     "sync": "node scripts/sync-assets.mjs",
     "postcapture": "node scripts/sync-assets.mjs",
     "studio": "npm run sync && remotion studio src/index.ts",
-    "preview": "npm run sync && remotion render src/index.ts CaseStudy out/preview-not-final.mp4 --scale=0.3333333333333333 --props='{\"preview\":true}'",
+    "preview": "npm run sync && remotion render src/index.ts CaseStudy out/preview-not-final.mp4 --scale=0.3333333333333333 --props=preview-props.json",
     "check": "npm run sync && tsc --noEmit && node scripts/check-project.mjs",
     "render": "npm run sync && node scripts/check-project.mjs --strict && remotion render src/index.ts CaseStudy out/dilettare-case-study.mp4"
   },
